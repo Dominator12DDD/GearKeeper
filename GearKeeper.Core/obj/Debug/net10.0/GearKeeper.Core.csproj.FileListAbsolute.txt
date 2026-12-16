@@ -10,3 +10,4 @@ C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net
 C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\refint\GearKeeper.Core.dll
 C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.pdb
 C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\ref\GearKeeper.Core.dll
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.csproj.AssemblyReference.cache

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GearKeeper.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7de7ed04f960dde562e7399fcc68f02e6607ac57")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+633f3ce81f96aeff825860f0722a3cbe4bf6e9c6")]
 [assembly: System.Reflection.AssemblyProductAttribute("GearKeeper.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GearKeeper.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
