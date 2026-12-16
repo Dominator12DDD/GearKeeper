@@ -1,0 +1,12 @@
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\bin\Debug\net10.0\GearKeeper.Core.deps.json
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\bin\Debug\net10.0\GearKeeper.Core.dll
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\bin\Debug\net10.0\GearKeeper.Core.pdb
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.AssemblyInfoInputs.cache
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.AssemblyInfo.cs
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.csproj.CoreCompileInputs.cache
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.sourcelink.json
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.dll
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\refint\GearKeeper.Core.dll
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.pdb
+C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\ref\GearKeeper.Core.dll
