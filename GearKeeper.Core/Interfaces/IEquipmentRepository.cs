@@ -8,4 +8,10 @@ cancellationToken);
     Task AddAsync(Equipment equipment, CancellationToken
 cancellationToken);
     Task SaveChangesAsync(CancellationToken cancellationToken);
+    Task<Equipment> GetByIdAsync(int id);
+    Task<IEnumerable<Equipment>> GetAllAsync();
+    Task AddAsync(Equipment equipment);
+    Task UpdateAsync(Equipment equipment);
+    Task DeleteAsync(int id);
+    Task CreateAsync(Equipment equipment);
 }
