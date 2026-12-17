@@ -11,3 +11,16 @@ C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net
 C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.pdb
 C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\ref\GearKeeper.Core.dll
 C:\Users\domin\Desktop\.Net\Assignments\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.csproj.AssemblyReference.cache
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\bin\Debug\net10.0\GearKeeper.Core.deps.json
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\bin\Debug\net10.0\GearKeeper.Core.dll
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\bin\Debug\net10.0\GearKeeper.Core.pdb
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.csproj.AssemblyReference.cache
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.AssemblyInfoInputs.cache
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.AssemblyInfo.cs
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.csproj.CoreCompileInputs.cache
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.sourcelink.json
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.dll
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\refint\GearKeeper.Core.dll
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\GearKeeper.Core.pdb
+C:\Users\dravl\Downloads\GearKeeper\GearKeeper.Core\obj\Debug\net10.0\ref\GearKeeper.Core.dll
